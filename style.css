@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #EEC643;
+    color: #141414;
+    height: 100vh;
+    width: 100vw;
+}
+
+#container{
+    font-size: 2rem;
+    text-align: center;
+    margin-top: 20px;
+}
+
+button{
+    background-color: #141414;
+    color: #EEF0F2;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #272525;
+}
+
+button:active{
+    background-color: #000000;
+}
+
+input{
+    margin-top: 20px;
+    font-size: 1.8rem;
+    width: 15%;
+    text-align: center;
+}
+
+#diceResult {
+    margin: 5px;
+}
+
+#diceImages img {
+    width: 150px;
+    margin: 10px;
+}
